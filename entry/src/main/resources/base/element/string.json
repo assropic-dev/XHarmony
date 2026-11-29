@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "XHarmony 独立客户端"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "XHarmony"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "XHarmony"
+    }
+  ]
+}

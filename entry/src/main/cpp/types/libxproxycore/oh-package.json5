@@ -1,0 +1,7 @@
+{
+  "name": "libxproxycore.so",
+  "types": "./index.d.ts",
+  "version": "1.0.0",
+  "license": "GPL-3.0-only",
+  "description": "Embedded Mihomo Clash Meta N-API Core for XHarmony"
+}

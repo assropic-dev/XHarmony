@@ -1,0 +1,34 @@
+# IDE, build caches and local dependencies
+.DS_Store
+.idea/
+.hvigor/
+.cxx/
+.preview/
+oh_modules/
+node_modules/
+build/
+local.properties
+
+# Local signing material and environment overrides
+.sign/
+*.p12
+*.pfx
+*.p7b
+*.jks
+*.keystore
+*.key
+*.pem
+*.cer
+*.crt
+.env
+.env.*
+
+# Generated packages and native binaries
+*.hap
+*.app
+*.hsp
+*.har
+*.so
+*.so.*
+*.a
+*.o
