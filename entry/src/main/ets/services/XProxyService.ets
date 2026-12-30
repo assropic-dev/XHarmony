@@ -256,7 +256,7 @@ export class XProxyService {
     }
     try {
       p.putSync(KEY_PROXY_CONFIG, JSON.stringify(next));
-      p.flushSync();
+      p.flush().catch((): void => {});
     } catch (_err) {
     }
   }
