@@ -73,7 +73,7 @@ export class XPrefsService {
     }
     try {
       p.putSync(KEY_THEME, mode);
-      p.flushSync();
+      p.flush().catch((): void => {});
     } catch (_err) {
     }
   }
